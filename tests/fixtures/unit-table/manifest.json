@@ -1,0 +1,7 @@
+{
+  "id": "unit-table",
+  "kind": "unit",
+  "version": "0.1.0",
+  "driver": "driver-table",
+  "payload": "payload/table.json"
+}

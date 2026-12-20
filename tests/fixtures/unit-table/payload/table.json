@@ -1,0 +1,8 @@
+{
+  "columns": [
+    "id",
+    "name"
+  ],
+  "delimiter": ",",
+  "file": "rows.csv"
+}

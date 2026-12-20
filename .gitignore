@@ -1,0 +1,11 @@
+.zig-cache/
+zig-out/
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+*.pdb
